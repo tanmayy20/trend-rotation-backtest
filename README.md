@@ -11,13 +11,13 @@ I trade with a discretionary trend-following style. This project turns those rul
   - In 2010–2026, it gave up 5.5 points a year (8.2% vs 13.7%) for a drawdown of -20% instead of -34%.
 - **Adding more rules didn't create an edge.** Stops, trailing exits and scale-outs changed results by about ±1% a year. The limit is the entry and stock selection. My guess is that the missing piece is earnings data, which free price data can't provide.
 
-![Sharpe vs buy & hold](results/summary/sharpe_vs_bh.png)
+![Sharpe vs buy & hold](results/sharpe_vs_bh.png)
 
-![Drawdown vs buy & hold](results/summary/drawdown_vs_bh.png)
+![Drawdown vs buy & hold](results/drawdown_vs_bh.png)
 
-![S&P 500 2010-2026](results/summary/equity_sp500_2010.png)
+![S&P 500 2010-2026](results/equity_sp500_2010.png)
 
-![S&P 500 2000-2009](results/summary/equity_sp500_2000.png)
+![S&P 500 2000-2009](results/equity_sp500_2000.png)
 
 ## Where this started
 
@@ -142,7 +142,7 @@ The headline version of every round, re-run on the same five data sets (`python 
 | `vcp.py` | Round 6: Trend Template and tight-base breakout entry |
 | `exit_trail.py`, `trim_trail.py` | Rounds 7–8: trailing-EMA exits and scale-outs |
 | `all_rounds.py` | Re-runs every round on the same five sets, adds round 9 and builds the scoreboard and charts |
-| `results/` | Every output used here; each round's folder has a `SUMMARY.md` and full trade logs |
+| `results/` | Outputs used here. Scoreboard and charts at the top level; each round's files start with its number (for example `r6_breakout_SUMMARY.md`). Running a script rebuilds that round's full outputs, including trade logs. |
 
 ## How to run
 
